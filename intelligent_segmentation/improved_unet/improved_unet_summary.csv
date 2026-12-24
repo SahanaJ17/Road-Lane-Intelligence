@@ -1,0 +1,6 @@
+Metric,Value
+Pixel Accuracy,0.9903176171439034
+Mean Foreground IoU,0.577147130863805
+Mean Foreground Dice,0.7188898120151587
+Training Time (minutes),243.6068214694659
+Average Batch Inference Time (seconds),0.43389847448893953

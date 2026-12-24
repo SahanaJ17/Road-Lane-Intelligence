@@ -1,0 +1,6 @@
+Metric,Value
+Classification Accuracy,0.877262443438914
+Classification Precision,0.9316529266371631
+Classification Recall,0.5905403862312976
+Classification F1,0.6549091228691848
+Gaussian Processing Time (ms),0.5405219999374822
